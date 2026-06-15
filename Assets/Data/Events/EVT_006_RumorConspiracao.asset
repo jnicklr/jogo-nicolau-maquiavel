@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_006_RumorConspiracao
+  m_EditorClassIdentifier: 
+  eventId: EVT_006_RUMOR_CONSPIRACAO
+  title: "Rumor de Conspira\xE7\xE3o"
+  speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+  introLines:
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Alteza, meus ouvidos na corte trouxeram algo que n\xE3o pode esperar."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Dois senhores das casas menores falaram em 'sucess\xE3o prematura' atr\xE1s
+      de portas fechadas. H\xE1 nomes, h\xE1 datas, h\xE1 ouro trocando de m\xE3os."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Posso agir de v\xE1rias maneiras. Todas t\xEAm pre\xE7o."
+  questionText: "Como agir contra a conspira\xE7\xE3o?"
+  choices:
+  - choiceId: EVT_006_A
+    label: "Prend\xEA-los esta noite, sem julgamento."
+    effects:
+    - variable: 3
+      delta: 15
+    - variable: 1
+      delta: -10
+    - variable: 7
+      delta: 5
+    - variable: 0
+      delta: 5
+    consequenceText: As correntes falam mais alto que as provas. A corte aprende
+      a sussurrar ainda mais baixo.
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_006_B
+    label: "Vigiar em sil\xEAncio e deix\xE1-los enforcar-se com a pr\xF3pria corda."
+    effects:
+    - variable: 0
+      delta: 5
+    - variable: 7
+      delta: 5
+    - variable: 3
+      delta: 5
+    consequenceText: "Isabetta tece a teia com paci\xEAncia. Os conspiradores dormem
+      tranquilos \u2014 por enquanto, e por engano."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_006_C
+    label: "Confront\xE1-los publicamente e exigir juramento de lealdade."
+    effects:
+    - variable: 4
+      delta: 5
+    - variable: 1
+      delta: -10
+    - variable: 3
+      delta: 5
+    - variable: 0
+      delta: -5
+    consequenceText: "Os dois juram de joelhos diante da corte. Juramentos arrancados
+      valem o m\xE1rmore em que ecoam."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_006_D
+    label: "Ignorar: rumores s\xE3o o esporte favorito da corte."
+    effects:
+    - variable: 7
+      delta: -10
+    - variable: 0
+      delta: -10
+    consequenceText: "Talvez fosse s\xF3 conversa. O problema de ignorar sementes
+      \xE9 descobrir tarde demais o que floresceu."
+    nextEvent: {fileID: 0}
+  conditions: []

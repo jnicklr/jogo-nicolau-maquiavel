@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_V04_FavoritoDoPovo
+  m_EditorClassIdentifier: 
+  eventId: EVT_V04_FAVORITO_DO_POVO
+  title: O Favorito do Povo
+  speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+  introLines:
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "Alteza, a corte me enviou com um aviso amig\xE1vel. O senhor sabe como
+      s\xE3o os avisos amig\xE1veis."
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "A pra\xE7a canta seu nome, os mercados penduram seu retrato. As grandes
+      casas acham tudo... encantador. E aterrorizante."
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "Um pr\xEDncipe amado pelo povo n\xE3o precisa de nobres. Os nobres sabem
+      fazer essa conta."
+  questionText: O que fazer com o amor do povo e o medo dos nobres?
+  choices:
+  - choiceId: EVT_V04_A
+    label: "Tranquilizar as casas com cargos e privil\xE9gios renovados."
+    effects:
+    - variable: 1
+      delta: 10
+    - variable: 2
+      delta: -5
+    - variable: 5
+      delta: -5
+    consequenceText: "Os sal\xF5es respiram aliviados. A pra\xE7a nota os novos bras\xF5es
+      nas carruagens \u2014 e canta um pouco mais baixo."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V04_B
+    label: "Usar o povo como aviso: o trono n\xE3o depende mais dos sal\xF5es."
+    effects:
+    - variable: 2
+      delta: 5
+    - variable: 1
+      delta: -15
+    - variable: 3
+      delta: 5
+    consequenceText: "A mensagem chega l\xEDmpida \xE0s grandes casas. Ova\xE7\xE3o
+      na pra\xE7a, sil\xEAncio nos sal\xF5es \u2014 e cartas viajando de noite."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V04_C
+    label: 'Unir os dois: festa do principado com povo e nobreza juntos.'
+    effects:
+    - variable: 7
+      delta: 5
+    - variable: 2
+      delta: 5
+    - variable: 1
+      delta: 5
+    - variable: 5
+      delta: -10
+    consequenceText: "Por uma noite, o vale inteiro dan\xE7a no mesmo p\xE1tio. Custa
+      caro fazer mundos diferentes dividirem o mesmo vinho."
+    nextEvent: {fileID: 0}
+  conditions:
+  - variable: 2
+    minValue: 70
+    maxValue: 100

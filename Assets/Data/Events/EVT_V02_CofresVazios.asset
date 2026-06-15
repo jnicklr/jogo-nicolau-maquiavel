@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_V02_CofresVazios
+  m_EditorClassIdentifier: 
+  eventId: EVT_V02_COFRES_VAZIOS
+  title: Cofres Vazios
+  speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+  introLines:
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: Alteza, os credores das grandes casas me procuraram. Falam alto demais
+      para o meu gosto.
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "O tesouro est\xE1 raso a ponto de se ver o fundo. As casas sabem \u2014
+      e abutres contam moedas melhor que ningu\xE9m."
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "H\xE1 ofertas na mesa. Nenhuma \xE9 generosa; todas s\xE3o poss\xEDveis."
+  questionText: Como encher os cofres vazios?
+  choices:
+  - choiceId: EVT_V02_A
+    label: "Empr\xE9stimo das grandes casas, com juros e sorrisos."
+    effects:
+    - variable: 5
+      delta: 15
+    - variable: 1
+      delta: 5
+    - variable: 0
+      delta: -5
+    - variable: 7
+      delta: -5
+    consequenceText: "O ouro entra em carro\xE7as brasonadas. Agora o trono deve
+      \xE0s casas \u2014 e d\xEDvida \xE9 coleira comprida."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V02_B
+    label: "Vender t\xEDtulos de nobreza a mercadores ricos."
+    effects:
+    - variable: 5
+      delta: 15
+    - variable: 1
+      delta: -10
+    - variable: 4
+      delta: -5
+    consequenceText: "Tr\xEAs mercadores acordam bar\xF5es. O sangue azul da corte
+      ferve diante da tinta fresca."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V02_C
+    label: "Imposto extraordin\xE1rio de guerra \u2014 sem guerra."
+    effects:
+    - variable: 5
+      delta: 10
+    - variable: 2
+      delta: -10
+    - variable: 3
+      delta: 5
+    - variable: 4
+      delta: -5
+    consequenceText: "O coletor passa duas vezes no mesmo m\xEAs. As portas se fecham
+      mais r\xE1pido a cada visita."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V02_D
+    label: "Cortar a pr\xF3pria corte: metade dos criados, banquetes e veludos."
+    effects:
+    - variable: 5
+      delta: 5
+    - variable: 4
+      delta: 10
+    - variable: 1
+      delta: -5
+    consequenceText: "Um pr\xEDncipe que janta sopa d\xE1 um exemplo inc\xF4modo.
+      A pra\xE7a respeita; a corte morde o guardanapo."
+    nextEvent: {fileID: 0}
+  conditions:
+  - variable: 5
+    minValue: 0
+    maxValue: 25

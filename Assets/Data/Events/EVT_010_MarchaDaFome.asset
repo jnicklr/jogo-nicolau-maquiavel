@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_010_MarchaDaFome
+  m_EditorClassIdentifier: 
+  eventId: EVT_010_MARCHA_DA_FOME
+  title: A Marcha da Fome
+  speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+  introLines:
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: "Alteza, n\xE3o venho sozinha desta vez. Atr\xE1s de mim, na estrada, caminham
+      mil est\xF4magos vazios."
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: "O inverno comeu o que a crise deixou. As aldeias do sul marcham para o
+      castelo \u2014 n\xE3o com armas, com panelas."
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: "Amanh\xE3 estar\xE3o nos port\xF5es. O que encontrar\xE3o quando chegarem?"
+  questionText: "O que a marcha encontrar\xE1 nos port\xF5es?"
+  choices:
+  - choiceId: EVT_010_A
+    label: "Os celeiros reais abertos e sopa nos p\xE1tios."
+    effects:
+    - variable: 2
+      delta: 15
+    - variable: 5
+      delta: -15
+    - variable: 7
+      delta: 5
+    consequenceText: "O castelo cheira a p\xE3o pela primeira vez em anos. O tesoureiro
+      chora; a pra\xE7a canta."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_010_B
+    label: "Terras confiscadas dos conspiradores, distribu\xEDdas aos famintos."
+    effects:
+    - variable: 2
+      delta: 10
+    - variable: 1
+      delta: -15
+    - variable: 0
+      delta: -5
+    - variable: 7
+      delta: 5
+    consequenceText: "Lavradores entram em campos que eram de senhores. O povo planta;
+      a nobreza conspira com mais m\xE9todo."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_010_C
+    label: "Port\xF5es fechados e arqueiros nas muralhas."
+    effects:
+    - variable: 3
+      delta: 15
+    - variable: 2
+      delta: -15
+    - variable: 7
+      delta: -10
+    consequenceText: "A marcha para diante das setas e acampa no frio. Toda noite,
+      as fogueiras deles lembram ao castelo que continuam l\xE1."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_010_D
+    label: Trabalho nas obras da muralha em troca de comida.
+    effects:
+    - variable: 5
+      delta: -5
+    - variable: 2
+      delta: 5
+    - variable: 6
+      delta: 5
+    - variable: 7
+      delta: 5
+    consequenceText: "A fome vira pedra sobre pedra. N\xE3o \xE9 caridade nem chicote
+      \u2014 \xE9 um contrato, e contratos o povo entende."
+    nextEvent: {fileID: 0}
+  conditions: []

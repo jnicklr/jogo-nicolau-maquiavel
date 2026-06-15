@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b82df0b3a98fa243b738bd74e63f6a5, type: 3}
+  m_Name: DAY_1_OPrimeiroTeste
+  m_EditorClassIdentifier: 
+  dayNumber: 1
+  dayTitle: O Primeiro Teste
+  introNotification: O trono mudou de dono. O reino observa.
+  audiences:
+  - primaryEvent: {fileID: 11400000, guid: 0e46a8c914d8b954287c699ca75444d9, type: 2}
+    variants: []
+  - primaryEvent: {fileID: 11400000, guid: 42824d4f148a4684688d9c0189811029, type: 2}
+    variants: []
+  - primaryEvent: {fileID: 11400000, guid: adc9a571434f85d43be2ccc23eaa1c3c, type: 2}
+    variants: []
+  - primaryEvent: {fileID: 11400000, guid: 7f990df0acd23ef46b4cc7dd1be6c5af, type: 2}
+    variants: []

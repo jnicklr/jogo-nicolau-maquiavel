@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_008_DizimoDoTemplo
+  m_EditorClassIdentifier: 
+  eventId: EVT_008_DIZIMO_TEMPLO
+  title: "O D\xEDzimo do Templo"
+  speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+  introLines:
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "Alteza, volto como mensageiro de um assunto... delicado. O Alto Prior
+      do Templo da Chama pede audi\xEAncia atrav\xE9s de mim."
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "O Templo deseja isen\xE7\xE3o perp\xE9tua de impostos sobre suas terras.
+      Em troca, oferece rezar pela alma do principado."
+  - speakerName: Ruggiero
+    speaker: {fileID: 11400000, guid: 153114b96e7001248b1632bf15ec02d1, type: 2}
+    text: "As terras do Templo s\xE3o um quinto do vale, devo lembrar. Almas n\xE3o
+      pagam estradas."
+  questionText: Que resposta dar ao Templo da Chama?
+  choices:
+  - choiceId: EVT_008_A
+    label: "Conceder a isen\xE7\xE3o e pedir a b\xEAn\xE7\xE3o p\xFAblica do Prior."
+    effects:
+    - variable: 1
+      delta: 5
+    - variable: 2
+      delta: 10
+    - variable: 5
+      delta: -10
+    consequenceText: "Os sinos dobram em seu nome no dia seguinte. A f\xE9 do povo
+      cresce; a do tesoureiro, definha."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_008_B
+    label: "Negar: diante da lei, o Templo \xE9 terra como qualquer outra."
+    effects:
+    - variable: 5
+      delta: 10
+    - variable: 2
+      delta: -10
+    - variable: 7
+      delta: -5
+    - variable: 4
+      delta: 5
+    consequenceText: "O Prior recebe a recusa com um sorriso de quem reza \u2014
+      e arquiva. Nas missas, a palavra '\xEDmpio' aparece com frequ\xEAncia nova."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_008_C
+    label: "Isen\xE7\xE3o parcial, em troca de o Templo sustentar os pobres do vale."
+    effects:
+    - variable: 2
+      delta: 10
+    - variable: 5
+      delta: -5
+    - variable: 4
+      delta: 5
+    consequenceText: "Os celeiros do Templo se abrem aos famintos com o seu selo
+      na porta. Caridade com remetente tamb\xE9m \xE9 governo."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_008_D
+    label: Adiar a resposta e auditar discretamente as riquezas do Templo.
+    effects:
+    - variable: 3
+      delta: 5
+    - variable: 7
+      delta: 5
+    - variable: 4
+      delta: -5
+    consequenceText: "Os contadores entram pelos fundos enquanto os fi\xE9is saem
+      pela frente. O que encontram renderia muitos serm\xF5es."
+    nextEvent: {fileID: 0}
+  conditions: []

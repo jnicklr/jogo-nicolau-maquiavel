@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_INSTAVEL
+  m_EditorClassIdentifier: 
+  endingId: END_INSTAVEL
+  title: Um Trono de Vidro
+  narrative: "O trono continua seu \u2014 por enquanto. Mas o principado fecha o
+    terceiro dia como uma mesa de tr\xEAs pernas: de p\xE9, desde que ningu\xE9m
+    se apoie.\n\nNobres ressentidos, povo desconfiado, cofres incertos, vizinhos
+    atentos. O senhor governa, sim. A pergunta que o vale inteiro faz em voz baixa
+    \xE9: at\xE9 quando?"
+  type: 2
+  conditions: []
+  priority: 99
+  isFallback: 1

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_005_CartaDoDucado
+  m_EditorClassIdentifier: 
+  eventId: EVT_005_CARTA_DUCADO
+  title: A Carta do Ducado
+  speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+  introLines:
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: Alteza. Caterina di Ferrante, embaixadora do Ducado de Morvano.
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: "Meu senhor oferece alian\xE7a: mil lan\xE7as e o ouro que as acompanha,
+      \xE0 disposi\xE7\xE3o do seu trono."
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: "Em troca, pede apenas o porto de Sal Maggiore e... gratid\xE3o. A gratid\xE3o
+      \xE9 a parte mais cara, claro."
+  questionText: "Como responder \xE0 oferta do Ducado?"
+  choices:
+  - choiceId: EVT_005_A
+    label: "Aceitar a alian\xE7a e ceder o porto."
+    effects:
+    - variable: 6
+      delta: 15
+    - variable: 5
+      delta: 5
+    - variable: 4
+      delta: -10
+    - variable: 7
+      delta: -5
+    consequenceText: "As lan\xE7as do Ducado marcham sob sua bandeira. No cais de
+      Sal Maggiore, arriaram a que era sua."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_005_B
+    label: "Recusar com cortesia firme: o principado n\xE3o se vende."
+    effects:
+    - variable: 4
+      delta: 10
+    - variable: 6
+      delta: -5
+    - variable: 1
+      delta: 5
+    consequenceText: "Caterina sorri como quem guarda a resposta para outro dia.
+      O reino ergue a cabe\xE7a \u2014 e fica sozinho com ela."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_005_C
+    label: "Negociar: alian\xE7a sim, porto n\xE3o \u2014 oferecer rotas comerciais."
+    effects:
+    - variable: 7
+      delta: 5
+    - variable: 5
+      delta: -5
+    - variable: 4
+      delta: 5
+    - variable: 6
+      delta: 5
+    consequenceText: "O acordo nasce menor e mais honesto. Ningu\xE9m celebra, ningu\xE9m
+      afia facas."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_005_D
+    label: Fingir interesse e ganhar tempo para sondar o Ducado.
+    effects:
+    - variable: 7
+      delta: 5
+    - variable: 4
+      delta: -5
+    consequenceText: A diplomacia vira jogo de espelhos. Isabetta ganha trabalho;
+      o Ducado, suspeitas.
+    nextEvent: {fileID: 0}
+  conditions: []

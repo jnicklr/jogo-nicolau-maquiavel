@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_REVOLTA
+  m_EditorClassIdentifier: 
+  endingId: END_REVOLTA
+  title: "A Pra\xE7a em Chamas"
+  narrative: "Come\xE7ou nos mercados, com panelas vazias batendo umas nas outras.
+    Sem amor e sem medo, nada segurava a pra\xE7a \u2014 e a pra\xE7a veio. Os port\xF5es
+    do castelo n\xE3o foram derrubados: foram abertos por dentro, por criados que
+    tamb\xE9m tinham fome.\n\nA hist\xF3ria chamar\xE1 isso de levante. O povo chama
+    de cobran\xE7a."
+  type: 1
+  conditions:
+  - variable: 2
+    minValue: 0
+    maxValue: 10
+  - variable: 3
+    minValue: 0
+    maxValue: 49
+  priority: 11
+  isFallback: 0

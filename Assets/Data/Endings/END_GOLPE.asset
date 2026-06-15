@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_GOLPE
+  m_EditorClassIdentifier: 
+  endingId: END_GOLPE
+  title: Golpe no Escuro
+  narrative: "Vieram de madrugada, com selos quebrados e espadas limpas. Nenhum guarda
+    gritou \u2014 ningu\xE9m achou que valesse a pena. A corte que o senhor perdeu
+    e o ex\xE9rcito que deixou de pagar assinaram juntos o mesmo documento: a sua
+    abdica\xE7\xE3o.\n\nH\xE1 um navio esperando. \xC9 mais cortesia do que costumam
+    oferecer."
+  type: 1
+  conditions:
+  - variable: 0
+    minValue: 0
+    maxValue: 10
+  - variable: 1
+    minValue: 0
+    maxValue: 20
+  priority: 10
+  isFallback: 0

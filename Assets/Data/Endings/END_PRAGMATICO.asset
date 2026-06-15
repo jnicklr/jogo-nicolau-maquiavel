@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_PRAGMATICO
+  m_EditorClassIdentifier: 
+  endingId: END_PRAGMATICO
+  title: O Equilibrista
+  narrative: "Nenhuma can\xE7\xE3o ser\xE1 composta sobre seu governo \u2014 e isso,
+    o senhor aprendeu, \xE9 o maior dos elogios. As contas fecham, as fac\xE7\xF5es
+    se equilibram, as crises morrem pequenas.\n\nO principado atravessa os anos como
+    um navio bem lastreado: sem gl\xF3ria, sem naufr\xE1gio. O c\xE1lculo frio n\xE3o
+    aquece ningu\xE9m, mas mant\xE9m todos vivos."
+  type: 2
+  conditions:
+  - variable: 7
+    minValue: 55
+    maxValue: 100
+  priority: 32
+  isFallback: 0

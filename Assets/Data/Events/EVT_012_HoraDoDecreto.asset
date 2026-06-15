@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_012_HoraDoDecreto
+  m_EditorClassIdentifier: 
+  eventId: EVT_012_HORA_DO_DECRETO
+  title: A Hora do Decreto
+  speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+  introLines:
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Alteza, tr\xEAs dias. O reino j\xE1 sabe quem o senhor n\xE3o \xE9. Hoje,
+      com um decreto, dir\xE1 quem \xE9."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "A corte, a pra\xE7a, os quart\xE9is e os vizinhos \u2014 todos ler\xE3o
+      o mesmo pergaminho, e cada um procurar\xE1 nele o pr\xF3prio nome."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "O escriv\xE3o aguarda. Que governo escrevemos?"
+  questionText: "Qual ser\xE1 o Decreto da Coroa?"
+  choices:
+  - choiceId: EVT_012_A
+    label: "Decreto do Povo: p\xE3o garantido e voz \xE0s aldeias no conselho."
+    effects:
+    - variable: 2
+      delta: 15
+    - variable: 1
+      delta: -10
+    - variable: 5
+      delta: -5
+    consequenceText: "O pergaminho \xE9 lido nas pra\xE7as antes das cortes. H\xE1
+      festa nas aldeias e gelo nos sal\xF5es."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_012_B
+    label: 'Decreto da Ordem: tribunais marciais e toque de recolher.'
+    effects:
+    - variable: 3
+      delta: 15
+    - variable: 7
+      delta: 10
+    - variable: 2
+      delta: -10
+    consequenceText: O vale inteiro passa a dormir cedo. As ruas ficam seguras, vazias
+      e atentas.
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_012_C
+    label: "Decreto da Gl\xF3ria: festivais, monumentos e arautos em todas as vilas."
+    effects:
+    - variable: 4
+      delta: 15
+    - variable: 5
+      delta: -10
+    - variable: 7
+      delta: -5
+    consequenceText: "Seu nome viaja mais r\xE1pido que os impostos que o financiam.
+      Brilho tamb\xE9m \xE9 argamassa \u2014 at\xE9 a primeira chuva."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_012_D
+    label: "Decreto do Equil\xEDbrio: um conselho com nobres, povo e ex\xE9rcito."
+    effects:
+    - variable: 7
+      delta: 10
+    - variable: 1
+      delta: 5
+    - variable: 2
+      delta: 5
+    - variable: 0
+      delta: 5
+    - variable: 4
+      delta: -5
+    consequenceText: "Ningu\xE9m ganha tudo e ningu\xE9m fica de fora. \xC9 o tipo
+      de decreto que n\xE3o inspira can\xE7\xF5es \u2014 apenas anos de governo."
+    nextEvent: {fileID: 0}
+  conditions: []

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_TIRANIA
+  m_EditorClassIdentifier: 
+  endingId: END_TIRANIA
+  title: Tirano Sem Trono
+  narrative: "O medo funcionou at\xE9 o dia em que ficou maior que a recompensa de
+    obedecer. Carrascos desertam, espi\xF5es vendem segredos em dobro, e o sil\xEAncio
+    que o senhor cultivou esconde agora todas as l\xE2minas.\n\nTiranos n\xE3o caem
+    por barulho \u2014 caem porque, no fim, ningu\xE9m mais avisa quando a queda
+    come\xE7a."
+  type: 1
+  conditions:
+  - variable: 3
+    minValue: 90
+    maxValue: 100
+  - variable: 2
+    minValue: 0
+    maxValue: 15
+  - variable: 0
+    minValue: 0
+    maxValue: 20
+  priority: 12
+  isFallback: 0

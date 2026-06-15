@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_004_GraoDesaparecido
+  m_EditorClassIdentifier: 
+  eventId: EVT_004_GRAO_DESAPARECIDO
+  title: "O Gr\xE3o Desaparecido"
+  speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+  introLines:
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: Alteza, me chamo Marta. Falo pelos mercados, pelos fornos e pelas filas
+      que crescem.
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: "Os estoques de gr\xE3o do celeiro p\xFAblico sumiram antes da feira. Algu\xE9m
+      lucra com a fome que vem."
+  - speakerName: Marta
+    speaker: {fileID: 11400000, guid: 2ce70e821fbb15e43ae6622bcf1c0320, type: 2}
+    text: "O povo ainda n\xE3o culpa o trono. Ainda."
+  questionText: "O que fazer sobre o gr\xE3o desaparecido?"
+  choices:
+  - choiceId: EVT_004_A
+    label: "Abrir investiga\xE7\xE3o p\xFAblica e punir os culpados diante da pra\xE7a."
+    effects:
+    - variable: 4
+      delta: 10
+    - variable: 2
+      delta: 5
+    - variable: 1
+      delta: -5
+    - variable: 7
+      delta: -5
+    consequenceText: "A investiga\xE7\xE3o revela m\xE3os nobres no desvio. A verdade
+      alimenta a pra\xE7a \u2014 e indigesta os sal\xF5es."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_004_B
+    label: "Comprar gr\xE3o de emerg\xEAncia do vale vizinho."
+    effects:
+    - variable: 5
+      delta: -15
+    - variable: 2
+      delta: 10
+    - variable: 7
+      delta: 5
+    consequenceText: "O p\xE3o volta \xE0s mesas antes que a fome vire mem\xF3ria.
+      O pre\xE7o fica registrado nos cofres."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_004_C
+    label: Racionar o que resta sob guarda militar.
+    effects:
+    - variable: 3
+      delta: 10
+    - variable: 2
+      delta: -10
+    - variable: 7
+      delta: 5
+    consequenceText: "As filas andam em sil\xEAncio sob o olhar das lan\xE7as. H\xE1
+      ordem nas ruas \u2014 e fome nos olhos."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_004_D
+    label: "Declarar que o boato \xE9 exagero e nada fazer."
+    effects:
+    - variable: 5
+      delta: 5
+    - variable: 2
+      delta: -10
+    - variable: 7
+      delta: -5
+    - variable: 4
+      delta: -5
+    consequenceText: "Por uma semana, nada acontece. Depois, o pre\xE7o do p\xE3o
+      fala mais alto que os arautos."
+    nextEvent: {fileID: 0}
+  conditions: []

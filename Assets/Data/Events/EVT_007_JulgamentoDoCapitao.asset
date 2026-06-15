@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_007_JulgamentoDoCapitao
+  m_EditorClassIdentifier: 
+  eventId: EVT_007_JULGAMENTO_CAPITAO
+  title: "O Julgamento do Capit\xE3o"
+  speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+  introLines:
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: Alteza, trago um caso que envergonha minha farda.
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: "O capit\xE3o Druso, her\xF3i da fronteira, saqueou uma aldeia sob sua
+      prote\xE7\xE3o. Levou gr\xE3o, gado e a dignidade de quem jurou defender."
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: "Os homens o amam. A aldeia exige a corda. A decis\xE3o, pela lei, \xE9
+      sua."
+  questionText: "Qual \xE9 a senten\xE7a do capit\xE3o Druso?"
+  choices:
+  - choiceId: EVT_007_A
+    label: A forca, diante da aldeia saqueada.
+    effects:
+    - variable: 2
+      delta: 10
+    - variable: 3
+      delta: 10
+    - variable: 6
+      delta: -10
+    - variable: 0
+      delta: -5
+    consequenceText: "A aldeia assiste em sil\xEAncio \xE0 justi\xE7a. Nos quart\xE9is,
+      brindam ao capit\xE3o morto e estudam o pr\xEDncipe vivo."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_007_B
+    label: "Degrad\xE1-lo e faz\xEA-lo reconstruir a aldeia com as pr\xF3prias m\xE3os."
+    effects:
+    - variable: 4
+      delta: 10
+    - variable: 2
+      delta: 5
+    - variable: 6
+      delta: -5
+    consequenceText: "Druso carrega pedras onde antes carregou tochas. H\xE1 quem
+      chame isso de sabedoria; ele chama de senten\xE7a mais longa."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_007_C
+    label: "Absolv\xEA-lo: a fronteira precisa de her\xF3is, n\xE3o de cad\xE1veres."
+    effects:
+    - variable: 6
+      delta: 10
+    - variable: 0
+      delta: 10
+    - variable: 2
+      delta: -15
+    - variable: 4
+      delta: -10
+    consequenceText: "O ex\xE9rcito ruge o seu nome. Na aldeia, enterram a confian\xE7a
+      no trono junto com o que restou da colheita."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_007_D
+    label: "Julgamento secreto: ex\xEDlio silencioso e indeniza\xE7\xE3o \xE0 aldeia."
+    effects:
+    - variable: 5
+      delta: -10
+    - variable: 7
+      delta: 5
+    - variable: 4
+      delta: -5
+    - variable: 6
+      delta: 5
+    consequenceText: "O ouro cobre os telhados queimados e o sil\xEAncio cobre o
+      resto. Ningu\xE9m fica satisfeito \u2014 e ningu\xE9m se revolta."
+    nextEvent: {fileID: 0}
+  conditions: []

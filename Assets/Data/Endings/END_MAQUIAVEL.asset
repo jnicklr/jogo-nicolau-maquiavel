@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4e8c90d0b73f24c9f4cb62f09c8e49, type: 3}
+  m_Name: END_MAQUIAVEL
+  m_EditorClassIdentifier: 
+  endingId: END_MAQUIAVEL
+  title: "O Pr\xEDncipe de Maquiavel"
+  narrative: "Temido na medida, amado o bastante, respeitado al\xE9m das fronteiras.
+    O senhor compreendeu o que o florentino escreveu: a virt\xF9 n\xE3o \xE9 bondade
+    nem crueldade, mas o dom\xEDnio exato de ambas no momento exato.\n\nO principado
+    prospera, os inimigos hesitam, e as cr\xF4nicas registram um governante que nenhum
+    vizinho ousa testar. O Pr\xEDncipe, afinal, n\xE3o era um livro \u2014 era um
+    espelho."
+  type: 3
+  conditions:
+  - variable: 7
+    minValue: 70
+    maxValue: 100
+  - variable: 4
+    minValue: 60
+    maxValue: 100
+  - variable: 3
+    minValue: 40
+    maxValue: 70
+  - variable: 2
+    minValue: 40
+    maxValue: 100
+  priority: 20
+  isFallback: 0

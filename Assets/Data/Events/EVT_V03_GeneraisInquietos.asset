@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_V03_GeneraisInquietos
+  m_EditorClassIdentifier: 
+  eventId: EVT_V03_GENERAIS_INQUIETOS
+  title: Generais Inquietos
+  speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+  introLines:
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: "Alteza, venho fardado por respeito ao cargo \u2014 n\xE3o chame a guarda,
+      ou algu\xE9m far\xE1 uma bobagem."
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: "Os oficiais se reuniram ontem sem me convidar. Quando generais jantam
+      sozinhos, pr\xEDncipes deviam perder o sono."
+  - speakerName: Vittore
+    speaker: {fileID: 11400000, guid: b4bbe75909d0aed4b811ab11828067da, type: 2}
+    text: "Ainda posso segur\xE1-los. Diga-me com o qu\xEA."
+  questionText: Como segurar os oficiais?
+  choices:
+  - choiceId: EVT_V03_A
+    label: Dobrar o soldo dos oficiais e prometer terras.
+    effects:
+    - variable: 5
+      delta: -15
+    - variable: 0
+      delta: 15
+    - variable: 6
+      delta: 5
+    consequenceText: "Lealdade comprada \xE9 lealdade ainda assim. Os jantares secretos
+      viram brindes ao trono."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V03_B
+    label: "Prender os cabe\xE7as antes que ajam."
+    effects:
+    - variable: 3
+      delta: 10
+    - variable: 6
+      delta: -10
+    - variable: 0
+      delta: 5
+    - variable: 7
+      delta: -5
+    consequenceText: "Tr\xEAs coron\xE9is amanhecem nas masmorras. O ex\xE9rcito
+      engole seco e bate contin\xEAncia mais firme \u2014 por ora."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V03_C
+    label: "Assumir o comando pessoalmente e dormir nos quart\xE9is uma semana."
+    effects:
+    - variable: 0
+      delta: 10
+    - variable: 4
+      delta: 5
+    - variable: 6
+      delta: 5
+    consequenceText: "Um pr\xEDncipe que come o rancho dos soldados compra algo que
+      ouro n\xE3o paga. Vittore, pela primeira vez, sorri."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V03_D
+    label: "Dissolver o conselho de oficiais e promover sargentos fi\xE9is."
+    effects:
+    - variable: 0
+      delta: 5
+    - variable: 6
+      delta: -5
+    - variable: 3
+      delta: 5
+    - variable: 1
+      delta: -5
+    consequenceText: "Cabe\xE7as novas sobem com gratid\xE3o fresca. As antigas guardam
+      o rancor em ba\xFAs de campanha."
+    nextEvent: {fileID: 0}
+  conditions:
+  - variable: 0
+    minValue: 0
+    maxValue: 30

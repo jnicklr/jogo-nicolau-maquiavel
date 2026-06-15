@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_001_ProtestoNosPortoes
+  m_EditorClassIdentifier: 
+  eventId: EVT_001_PROTESTO_PORTOES
+  title: "Protesto nos Port\xF5es"
+  speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+  introLines:
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Minha Alteza, o trono j\xE1 est\xE1 ocupado, mas o reino ainda n\xE3o
+      est\xE1 convencido."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Os nobres observam seu primeiro gesto. O povo calcula o custo de obedecer.
+      E os inimigos esperam pelo menor sinal de hesita\xE7\xE3o."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "A partir de hoje, cada ordem dada neste sal\xE3o fortalecer\xE1 sua coroa
+      ou abrir\xE1 uma fenda sob seus p\xE9s."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Nem sempre ser\xE1 poss\xEDvel ser justo e permanecer seguro. Nem sempre
+      ser\xE1 seguro parecer cruel."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Governar \xE9 escolher quem ser\xE1 protegido, quem ser\xE1 contido e
+      qual perda o Estado pode suportar."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Se est\xE1 pronto, Alteza, o reino j\xE1 apresenta seu primeiro teste."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Meu pr\xEDncipe, camponeses se reuniram nos port\xF5es do castelo. Eles
+      pedem a redu\xE7\xE3o dos impostos e amea\xE7am bloquear a entrada de mercadorias."
+  questionText: "Como responder ao protesto diante dos port\xF5es?"
+  choices:
+  - choiceId: EVT_001_A
+    label: Reduzir os impostos.
+    effects:
+    - variable: 2
+      delta: 15
+    - variable: 5
+      delta: -10
+    - variable: 1
+      delta: -5
+    consequenceText: "O povo comemora sua decis\xE3o, mas os nobres enxergam fraqueza
+      em sua generosidade."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_001_B
+    label: Manter os impostos e prometer melhorias.
+    effects:
+    - variable: 5
+      delta: 5
+    - variable: 2
+      delta: -5
+    - variable: 4
+      delta: 5
+    consequenceText: "Sua promessa evita uma crise imediata, mas o povo aguardar\xE1
+      resultados concretos."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_001_C
+    label: Enviar soldados para dispersar o protesto.
+    effects:
+    - variable: 3
+      delta: 15
+    - variable: 2
+      delta: -15
+    - variable: 6
+      delta: -5
+    - variable: 7
+      delta: -5
+    consequenceText: "A multid\xE3o se dispersa, mas o sil\xEAncio nas ruas carrega
+      medo e ressentimento."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_001_D
+    label: Culpar os nobres pela crise.
+    effects:
+    - variable: 2
+      delta: 10
+    - variable: 1
+      delta: -15
+    - variable: 4
+      delta: 5
+    consequenceText: "O povo volta sua raiva contra a elite, mas os nobres come\xE7am
+      a discutir sua queda em segredo."
+    nextEvent: {fileID: 0}
+  conditions: []

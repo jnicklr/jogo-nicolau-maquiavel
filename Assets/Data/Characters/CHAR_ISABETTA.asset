@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e85fc74e50438a549b5e398949de5081, type: 3}
+  m_Name: CHAR_ISABETTA
+  m_EditorClassIdentifier: 
+  characterId: CHAR_ISABETTA
+  displayName: Isabetta
+  role: "Mensageira e olhos do trono. Serviu ao velho pr\xEDncipe; agora testa \u2014
+    e protege \u2014 o novo."
+  capsuleColor: {r: 0.369, g: 0.122, b: 0.165, a: 1}
+  portrait: {fileID: 21300000, guid: 0cedbfb3a16d41a46a29779a0dc06512, type: 3}

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_009_UltimatoDoDucado
+  m_EditorClassIdentifier: 
+  eventId: EVT_009_ULTIMATO_DUCADO
+  title: O Ultimato do Ducado
+  speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+  introLines:
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: "Alteza. Sem rever\xEAncias hoje: meu senhor mandou contar as lan\xE7as
+      na fronteira para que eu n\xE3o precisasse exagerar."
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: "Cinco mil homens acampam a dois dias de marcha. O Ducado exige tratado
+      de vassalagem \u2014 ou promete 'visitar' o vale."
+  - speakerName: Caterina
+    speaker: {fileID: 11400000, guid: 063a12ac6ec51984bb7debb91b39501f, type: 2}
+    text: "Pessoalmente, lamento. Profissionalmente, aguardo sua resposta at\xE9
+      o anoitecer."
+  questionText: Como responder ao ultimato de Morvano?
+  choices:
+  - choiceId: EVT_009_A
+    label: "Mobilizar o ex\xE9rcito e guarnecer a fronteira."
+    effects:
+    - variable: 5
+      delta: -15
+    - variable: 3
+      delta: 10
+    - variable: 6
+      delta: 5
+    - variable: 0
+      delta: 5
+    - variable: 7
+      delta: -5
+    consequenceText: "O vale inteiro escuta os tambores. As lan\xE7as do principado
+      formam diante das do Ducado \u2014 e o inverno decidir\xE1 quem pisca."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_009_B
+    label: Aceitar a vassalagem para poupar o povo da guerra.
+    effects:
+    - variable: 7
+      delta: 10
+    - variable: 4
+      delta: -15
+    - variable: 1
+      delta: -10
+    - variable: 2
+      delta: 5
+    consequenceText: Nenhuma aldeia arde. Nos mapas do Ducado, seu principado agora
+      aparece em letra menor.
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_009_C
+    label: "Propor casamento din\xE1stico entre as casas."
+    effects:
+    - variable: 1
+      delta: 10
+    - variable: 4
+      delta: 5
+    - variable: 7
+      delta: 5
+    - variable: 2
+      delta: -5
+    consequenceText: "Caterina ergue a sobrancelha \u2014 e leva a proposta. Guerras
+      j\xE1 foram impedidas por menos; tronos j\xE1 foram perdidos por isso."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_009_D
+    label: Subornar os generais do Ducado para 'atrasarem' a marcha.
+    effects:
+    - variable: 5
+      delta: -15
+    - variable: 3
+      delta: 5
+    - variable: 7
+      delta: 5
+    - variable: 4
+      delta: -5
+    consequenceText: "O ouro atravessa a fronteira de noite. A marcha 'encontra dificuldades
+      log\xEDsticas'. Ningu\xE9m pergunta; todos sabem."
+    nextEvent: {fileID: 0}
+  conditions: []

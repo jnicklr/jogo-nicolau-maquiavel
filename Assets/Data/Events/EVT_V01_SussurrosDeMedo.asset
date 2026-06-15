@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7421688e41a944d8389032c546f30e, type: 3}
+  m_Name: EVT_V01_SussurrosDeMedo
+  m_EditorClassIdentifier: 
+  eventId: EVT_V01_SUSSURROS_DE_MEDO
+  title: Sussurros de Medo
+  speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+  introLines:
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Alteza, preciso relatar algo incomum: o sil\xEAncio."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "Meus informantes n\xE3o trazem mais rumores \u2014 as pessoas t\xEAm medo
+      at\xE9 de sussurrar. Mercadores desviam do castelo. Fam\xEDlias atravessam
+      a fronteira de noite."
+  - speakerName: Isabetta
+    speaker: {fileID: 11400000, guid: 61cabd98471e1e74c80c2656f2791570, type: 2}
+    text: "O medo obedece r\xE1pido, mas governa mal um reino vazio."
+  questionText: "Como responder ao sil\xEAncio do medo?"
+  choices:
+  - choiceId: EVT_V01_A
+    label: "Anistia p\xFAblica e port\xF5es abertos por uma semana."
+    effects:
+    - variable: 3
+      delta: -15
+    - variable: 2
+      delta: 10
+    - variable: 7
+      delta: -5
+    consequenceText: "Aos poucos, as vozes voltam \xE0s pra\xE7as \u2014 desafinadas,
+      mas vivas."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V01_B
+    label: "Manter o punho: medo \xE9 obedi\xEAncia garantida."
+    effects:
+    - variable: 3
+      delta: 10
+    - variable: 2
+      delta: -10
+    - variable: 7
+      delta: 5
+    consequenceText: "O vale obedece como um cemit\xE9rio bem administrado."
+    nextEvent: {fileID: 0}
+  - choiceId: EVT_V01_C
+    label: "Espet\xE1culo de clem\xEAncia: perdoar um condenado famoso diante da
+      pra\xE7a."
+    effects:
+    - variable: 3
+      delta: -5
+    - variable: 4
+      delta: 10
+    - variable: 2
+      delta: 5
+    consequenceText: "A pra\xE7a chora com o perdoado. O medo recua um passo \u2014
+      e fica observando o teatro."
+    nextEvent: {fileID: 0}
+  conditions:
+  - variable: 3
+    minValue: 60
+    maxValue: 100
