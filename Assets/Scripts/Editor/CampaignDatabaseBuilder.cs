@@ -9,7 +9,7 @@ using ThePrince.Kingdom;
 namespace ThePrince.EditorTools
 {
     /// <summary>
-    /// Cria/atualiza todo o banco de dados da campanha "O Príncipe de Valdorno":
+    /// Cria/atualiza todo o banco de dados da campanha "O DILEMA DO PRÍNCIPE":
     /// 6 personagens, 16 eventos (12 principais + 4 variantes condicionais),
     /// 3 dias e 10 finais. Idempotente: rodar de novo atualiza os assets in-place.
     /// A lore completa está documentada em docs/LORE_E_BANCO_DE_DADOS.md.
@@ -41,27 +41,27 @@ namespace ThePrince.EditorTools
 
             CharacterDefinitionSO isabetta = Character("CHAR_ISABETTA", "Isabetta",
                 "Mensageira e olhos do trono. Serviu ao velho príncipe; agora testa — e protege — o novo.",
-                new Color(0.369f, 0.122f, 0.165f));
+                new Color(0.369f, 0.122f, 0.165f), CharacterGender.Female);
 
             CharacterDefinitionSO vittore = Character("CHAR_VITTORE", "Vittore",
                 "General da guarnição. Direto como uma lança; leal a quem paga e respeita os soldados.",
-                new Color(0.35f, 0.40f, 0.48f));
+                new Color(0.35f, 0.40f, 0.48f), CharacterGender.Male);
 
             CharacterDefinitionSO ruggiero = Character("CHAR_RUGGIERO", "Ruggiero",
                 "Nobre influente e porta-voz das grandes casas. Sorri com os dentes, calcula com os olhos.",
-                new Color(0.42f, 0.26f, 0.48f));
+                new Color(0.42f, 0.26f, 0.48f), CharacterGender.Male);
 
             CharacterDefinitionSO marta = Character("CHAR_MARTA", "Marta",
                 "Porta-voz do povo: mercados, fornos e filas. Diz as verdades que a corte prefere não ouvir.",
-                new Color(0.55f, 0.42f, 0.26f));
+                new Color(0.55f, 0.42f, 0.26f), CharacterGender.Female);
 
             CharacterDefinitionSO caterina = Character("CHAR_CATERINA", "Caterina",
                 "Embaixadora do Ducado de Morvano. Cortês, precisa e perigosa na mesma frase.",
-                new Color(0.20f, 0.45f, 0.45f));
+                new Color(0.20f, 0.45f, 0.45f), CharacterGender.Female);
 
             CharacterDefinitionSO cesare = Character("CHAR_CESARE", "Cesare",
                 "Conselheiro do antigo regime. Guarda segredos como outros guardam ouro — e cobra como banco.",
-                new Color(0.22f, 0.38f, 0.25f));
+                new Color(0.22f, 0.38f, 0.25f), CharacterGender.Male);
 
             // ----------------------------------------------------------------
             // Dia 1 — O Primeiro Teste
@@ -573,12 +573,13 @@ namespace ThePrince.EditorTools
         // Helpers de autoria
         // --------------------------------------------------------------------
 
-        private static CharacterDefinitionSO Character(string id, string displayName, string role, Color color)
+        private static CharacterDefinitionSO Character(string id, string displayName, string role, Color color, CharacterGender gender)
         {
             var asset = BuilderUtils.CreateOrLoadAsset<CharacterDefinitionSO>(CharactersRoot + id + ".asset");
             asset.characterId = id;
             asset.displayName = displayName;
             asset.role = role;
+            asset.gender = gender;
             asset.capsuleColor = color;
             asset.portrait = PortraitGenerator.EnsurePortrait(asset);
             EditorUtility.SetDirty(asset);

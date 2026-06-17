@@ -1,4 +1,4 @@
-# CHANGELOG — O Príncipe de Valdorno
+# CHANGELOG — O DILEMA DO PRÍNCIPE
 
 > **Contexto para a próxima sessão.** Este arquivo registra tudo que foi implementado
 > até agora. Leia-o antes de continuar o desenvolvimento.

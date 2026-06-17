@@ -30,6 +30,13 @@ namespace ThePrince.NPC
         private Vector3[] _path;
         private int _pathIndex;
         private Transform _faceTarget;
+        private Animator _animator;
+
+        /// <summary>Animator da animação de caminhada (opcional; null se usando o visual procedural).</summary>
+        public void SetAnimator(Animator animator)
+        {
+            _animator = animator;
+        }
 
         public void Enter(Vector3[] waypoints, Transform faceTarget)
         {
@@ -59,6 +66,20 @@ namespace ThePrince.NPC
                     FaceStep();
                     break;
             }
+
+            UpdateAnimator();
+        }
+
+        // Anda só nos modos de deslocamento; parado, congela a animação (só há clipe de walk).
+        private void UpdateAnimator()
+        {
+            if (_animator == null)
+            {
+                return;
+            }
+
+            bool walking = _mode == Mode.Entering || _mode == Mode.Leaving;
+            _animator.speed = walking ? 1f : 0f;
         }
 
         private void WalkStep()

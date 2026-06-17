@@ -16,5 +16,6 @@ MonoBehaviour:
   displayName: Cesare
   role: "Conselheiro do antigo regime. Guarda segredos como outros guardam ouro \u2014
     e cobra como banco."
+  gender: 0
   capsuleColor: {r: 0.22, g: 0.38, b: 0.25, a: 1}
   portrait: {fileID: 21300000, guid: 030d1d37ddeb09548860c53c2dd7a6c0, type: 3}

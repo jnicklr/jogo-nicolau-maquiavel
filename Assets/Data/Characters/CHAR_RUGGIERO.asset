@@ -16,5 +16,6 @@ MonoBehaviour:
   displayName: Ruggiero
   role: Nobre influente e porta-voz das grandes casas. Sorri com os dentes, calcula
     com os olhos.
+  gender: 0
   capsuleColor: {r: 0.42, g: 0.26, b: 0.48, a: 1}
   portrait: {fileID: 21300000, guid: 35aba6c0138ec41498feb97e23e5e8b0, type: 3}

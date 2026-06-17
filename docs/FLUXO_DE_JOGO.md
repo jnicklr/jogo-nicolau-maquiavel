@@ -1,4 +1,4 @@
-# Fluxo de Jogo — O Príncipe de Valdorno
+# Fluxo de Jogo — O DILEMA DO PRÍNCIPE
 
 > Fluxo completo após a Fase 3. Tudo acontece em **uma única cena**
 > (`ThroneRoom.unity`); o "voltar ao menu" é o reload da cena.

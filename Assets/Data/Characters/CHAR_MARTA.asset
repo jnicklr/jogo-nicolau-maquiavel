@@ -16,5 +16,6 @@ MonoBehaviour:
   displayName: Marta
   role: "Porta-voz do povo: mercados, fornos e filas. Diz as verdades que a corte
     prefere n\xE3o ouvir."
+  gender: 1
   capsuleColor: {r: 0.55, g: 0.42, b: 0.26, a: 1}
   portrait: {fileID: 21300000, guid: 663fa03f7071bdc4d8eff4bba8557892, type: 3}

@@ -1,4 +1,4 @@
-# O Príncipe de Valdorno — Lore e Banco de Dados Completo
+# O DILEMA DO PRÍNCIPE — Lore e Banco de Dados Completo
 
 > Documento de referência do conteúdo jogável. Todos os dados abaixo existem como
 > ScriptableObjects em `Assets/Data/` (gerados/atualizados por `Tools > Build Throne Room`)

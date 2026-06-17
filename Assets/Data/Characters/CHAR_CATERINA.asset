@@ -16,5 +16,6 @@ MonoBehaviour:
   displayName: Caterina
   role: "Embaixadora do Ducado de Morvano. Cort\xEAs, precisa e perigosa na mesma
     frase."
+  gender: 1
   capsuleColor: {r: 0.2, g: 0.45, b: 0.45, a: 1}
   portrait: {fileID: 21300000, guid: ebd08959214823747accd08250491df2, type: 3}

@@ -1,4 +1,4 @@
-# Direção de Arte — O Príncipe de Valdorno
+# Direção de Arte — O DILEMA DO PRÍNCIPE
 
 > Padrões visuais aplicados na Fase 3 (melhoria completa de design/estética).
 > Toda a cena é gerada por `Tools > Build Throne Room` — qualquer ajuste visual

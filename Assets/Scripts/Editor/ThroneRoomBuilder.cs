@@ -1311,7 +1311,7 @@ namespace ThePrince.EditorTools
             BuilderUtils.SetRect(topBand.rectTransform, new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(0.5f, 1f), Vector2.zero, new Vector2(0f, 300f));
             topBand.raycastTarget = false;
 
-            TextMeshProUGUI title = BuilderUtils.CreateText("Title", backdrop.transform, "O PRÍNCIPE DE VALDORNO", 68f, BuilderUtils.Gold, TextAlignmentOptions.Center, FontStyles.Bold);
+            TextMeshProUGUI title = BuilderUtils.CreateText("Title", backdrop.transform, "O DILEMA DO PRÍNCIPE", 68f, BuilderUtils.Gold, TextAlignmentOptions.Center, FontStyles.Bold);
             title.characterSpacing = 8f;
             BuilderUtils.SetRect(title.rectTransform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -90f), new Vector2(1500f, 90f));
 
@@ -1381,7 +1381,7 @@ namespace ThePrince.EditorTools
             var fitter = contentGo.AddComponent<ContentSizeFitter>();
             fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
-            AddCreditsBlock(contentGo.transform, "O PRÍNCIPE DE VALDORNO", 46f, BuilderUtils.Gold, FontStyles.Bold);
+            AddCreditsBlock(contentGo.transform, "O DILEMA DO PRÍNCIPE", 46f, BuilderUtils.Gold, FontStyles.Bold);
             AddCreditsBlock(contentGo.transform, "Um jogo inspirado em “O Príncipe”,\nde Nicolau Maquiavel", 26f, BuilderUtils.Parchment, FontStyles.Italic);
             AddCreditsBlock(contentGo.transform, "— GOVERNAR É ESCOLHER —", 20f, BuilderUtils.Gold, FontStyles.Normal);
             AddCreditsBlock(contentGo.transform, "DESIGN E DESENVOLVIMENTO\nEquipe do Projeto 3D", 22f, BuilderUtils.BodyTextColor, FontStyles.Normal);
@@ -1448,6 +1448,14 @@ namespace ThePrince.EditorTools
             npcSpawner.stopPoint = context.StopPoint;
             npcSpawner.faceTarget = context.ThroneFocus;
             npcSpawner.npcRoot = context.ActorsRoot;
+            npcSpawner.npcModel = LoadNpcModel("Assets/NPCGuard/source/Raja Selangor Berjalan.fbx");
+            npcSpawner.npcMaterial = AssetDatabase.LoadAssetAtPath<Material>("Assets/NPCGuard/NPCGuard.mat");
+            npcSpawner.npcAnimatorController =
+                AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/NPCGuard/NPCGuard.controller");
+            // Ajustar no Inspector do NpcSpawner se o modelo aparecer fora de escala ou de costas.
+            // O material/clipe/controller são gerados por Tools > Game Data > Configurar NPC Guard.
+            npcSpawner.modelEulerOffset = Vector3.zero;
+            npcSpawner.modelScale = Vector3.one;
 
             context.Interactor.viewCamera = context.Camera;
             context.Interactor.promptUI = ui.Prompt;
@@ -1485,6 +1493,17 @@ namespace ThePrince.EditorTools
             gameFlow.mainMenu = ui.MainMenu;
             gameFlow.creditsUI = ui.Credits;
             gameFlow.screenFader = ui.ScreenFader;
+        }
+
+        private static GameObject LoadNpcModel(string assetPath)
+        {
+            var model = AssetDatabase.LoadAssetAtPath<GameObject>(assetPath);
+            if (model == null)
+            {
+                Debug.LogWarning($"[ThroneRoomBuilder] Modelo de NPC não encontrado em '{assetPath}'. " +
+                                 "O spawner usará o visual procedural como fallback.");
+            }
+            return model;
         }
 
         private static void AddSceneToBuildSettings()

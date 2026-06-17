@@ -16,5 +16,6 @@ MonoBehaviour:
   displayName: Isabetta
   role: "Mensageira e olhos do trono. Serviu ao velho pr\xEDncipe; agora testa \u2014
     e protege \u2014 o novo."
+  gender: 1
   capsuleColor: {r: 0.369, g: 0.122, b: 0.165, a: 1}
   portrait: {fileID: 21300000, guid: 0cedbfb3a16d41a46a29779a0dc06512, type: 3}
